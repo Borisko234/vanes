@@ -1,294 +1,1757 @@
 <!DOCTYPE html>
 <html lang="sk">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vanesa Štítnická | Portfólio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    
-    <style>
-        :root {
-            --primary-color: #2c5f2d; /* Tmavozelená - evokuje prírodu a profesionalitu */
-            --secondary-color: #97bc62; /* Svetlozelená */
-            --bg-color: #f9fbf9;
-            --text-color: #333;
-            --card-bg: #ffffff;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanesa Štítnická — Lektorka, facilitátorka a projektová manažérka</title>
+<meta name="description" content="Workshopy, facilitácia a projektové vedenie pre organizácie, školy a iniciatívy v témach klímy, participácie a sociálnej spravodlivosti.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #f6efe6;
+    --cream-deep: #ede2d3;
+    --cream-soft: #fbf6ee;
+    --rose: #e8c5c0;
+    --rose-deep: #d49a93;
+    --bordeaux: #6b2733;
+    --bordeaux-soft: #8b3a47;
+    --sage: #8a9a7b;
+    --sage-deep: #5d6f54;
+    --ink: #2a2622;
+    --ink-soft: #5a544c;
+    --line: #d8cdbc;
+    --shadow: 0 1px 2px rgba(42, 38, 34, 0.04), 0 8px 32px rgba(107, 39, 51, 0.06);
+  }
 
-        body {
-            font-family: 'Poppins', sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            margin: 0;
-            padding: 0;
-            line-height: 1.6;
-        }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
 
-        h1, h2, h3 {
-            font-family: 'Playfair Display', serif;
-            color: var(--primary-color);
-        }
+  html { scroll-behavior: smooth; }
 
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.65;
+    font-weight: 400;
+    overflow-x: hidden;
+  }
 
-        /* HERO SEKCIA */
-        header {
-            background: linear-gradient(135deg, var(--primary-color), #1a3c1b);
-            color: white;
-            text-align: center;
-            padding: 4rem 1rem;
-        }
+  /* Subtle grain texture */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.4;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.18'/%3E%3C/svg%3E");
+    mix-blend-mode: multiply;
+  }
 
-        header h1 {
-            color: white;
-            font-size: 3rem;
-            margin-bottom: 0.5rem;
-        }
+  h1, h2, h3, h4 {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    color: var(--bordeaux);
+  }
 
-        header p {
-            font-size: 1.2rem;
-            opacity: 0.9;
-            max-width: 600px;
-            margin: 0 auto;
-        }
+  /* ============ NAVIGATION ============ */
+  nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    padding: 1.5rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(12px);
+    background: rgba(246, 239, 230, 0.85);
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.3s ease;
+  }
 
-        .social-links {
-            margin-top: 1.5rem;
-        }
+  nav.scrolled {
+    border-bottom-color: var(--line);
+  }
 
-        .social-links a {
-            color: white;
-            font-size: 1.5rem;
-            margin: 0 10px;
-            transition: transform 0.3s;
-            display: inline-block;
-        }
+  .nav-logo {
+    font-family: 'Fraunces', serif;
+    font-size: 1.25rem;
+    font-style: italic;
+    color: var(--bordeaux);
+    letter-spacing: -0.01em;
+  }
 
-        .social-links a:hover {
-            transform: translateY(-3px);
-            color: var(--secondary-color);
-        }
+  .nav-logo span {
+    font-style: normal;
+    font-weight: 500;
+  }
 
-        /* KONTAJNER */
-        .container {
-            max-width: 1000px;
-            margin: 0 auto;
-            padding: 2rem 1rem;
-        }
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+    align-items: center;
+  }
 
-        /* SEKCIE */
-        section {
-            margin-bottom: 3rem;
-        }
+  .nav-links a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: color 0.2s;
+    position: relative;
+  }
 
-        .section-title {
-            text-align: center;
-            margin-bottom: 2rem;
-            font-size: 2rem;
-            position: relative;
-        }
+  .nav-links a:hover {
+    color: var(--bordeaux);
+  }
 
-        .section-title::after {
-            content: '';
-            display: block;
-            width: 60px;
-            height: 3px;
-            background-color: var(--secondary-color);
-            margin: 10px auto 0;
-        }
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--bordeaux);
+    transition: width 0.3s;
+  }
 
-        /* KARTY */
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 1.5rem;
-        }
+  .nav-links a:hover::after {
+    width: 100%;
+  }
 
-        .card {
-            background: var(--card-bg);
-            padding: 1.5rem;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-            transition: transform 0.3s, box-shadow 0.3s;
-            border-left: 4px solid var(--secondary-color);
-        }
+  .nav-cta {
+    padding: 0.6rem 1.4rem;
+    background: var(--bordeaux);
+    color: var(--cream-soft) !important;
+    border-radius: 999px;
+    transition: all 0.3s;
+  }
 
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
-        }
+  .nav-cta:hover {
+    background: var(--bordeaux-soft);
+    transform: translateY(-1px);
+  }
 
-        .card h3 {
-            margin-top: 0;
-            font-size: 1.3rem;
-        }
+  .nav-cta::after { display: none; }
 
-        .card-date {
-            font-size: 0.85rem;
-            color: #777;
-            margin-bottom: 0.5rem;
-            display: block;
-            font-weight: 600;
-        }
+  .menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--bordeaux);
+    font-size: 1.5rem;
+  }
 
-        .tag {
-            background-color: #e8f5e9;
-            color: var(--primary-color);
-            padding: 3px 10px;
-            border-radius: 20px;
-            font-size: 0.8rem;
-            display: inline-block;
-            margin-top: 10px;
-        }
+  /* ============ HERO ============ */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    padding: 8rem 3rem 4rem;
+    position: relative;
+  }
 
-        /* MEDIA LINKY */
-        .media-link {
-            display: block;
-            margin-top: 10px;
-            color: var(--primary-color);
-            font-weight: 600;
-        }
-        
-        .media-link:hover {
-            text-decoration: underline;
-        }
+  .hero-decoration {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    background: radial-gradient(circle at 70% 30%, rgba(232, 197, 192, 0.4), transparent 60%);
+    pointer-events: none;
+  }
 
-        /* FOOTER */
-        footer {
-            text-align: center;
-            padding: 2rem;
-            background-color: #eee;
-            color: #666;
-            font-size: 0.9rem;
-        }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+  }
 
-        /* TLAČIDLO */
-        .btn {
-            display: inline-block;
-            background-color: var(--secondary-color);
-            color: white;
-            padding: 10px 25px;
-            border-radius: 50px;
-            margin-top: 20px;
-            font-weight: 600;
-            transition: background 0.3s;
-        }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--sage-deep);
+    font-weight: 500;
+    margin-bottom: 2rem;
+  }
 
-        .btn:hover {
-            background-color: var(--primary-color);
-        }
+  .hero-eyebrow::before {
+    content: '';
+    width: 30px;
+    height: 1px;
+    background: var(--sage-deep);
+  }
 
-    </style>
+  .hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4.75rem);
+    line-height: 1.02;
+    margin-bottom: 1.75rem;
+    font-weight: 300;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--rose-deep);
+    font-weight: 400;
+  }
+
+  .hero-subtitle {
+    font-size: 1.15rem;
+    color: var(--ink-soft);
+    max-width: 480px;
+    margin-bottom: 2.5rem;
+    line-height: 1.7;
+  }
+
+  .hero-cta-group {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .btn-primary {
+    padding: 0.95rem 2rem;
+    background: var(--bordeaux);
+    color: var(--cream-soft);
+    text-decoration: none;
+    border-radius: 999px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: none;
+    cursor: pointer;
+  }
+
+  .btn-primary:hover {
+    background: var(--bordeaux-soft);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(107, 39, 51, 0.18);
+  }
+
+  .btn-secondary {
+    color: var(--bordeaux);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.95rem 0;
+    border-bottom: 1px solid var(--bordeaux);
+    transition: all 0.3s;
+  }
+
+  .btn-secondary:hover {
+    border-bottom-color: var(--rose-deep);
+    color: var(--rose-deep);
+  }
+
+  /* ============ HERO CAROUSEL ============ */
+  .hero-carousel {
+    position: relative;
+    aspect-ratio: 4/5;
+    border-radius: 2px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(107, 39, 51, 0.15);
+  }
+
+  .hero-carousel::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    pointer-events: none;
+  }
+
+  .carousel-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .carousel-slide.active {
+    opacity: 1;
+  }
+
+  .carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .carousel-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 2.5rem 2rem 2rem;
+    background: linear-gradient(to top, rgba(42, 38, 34, 0.85) 0%, transparent 100%);
+    color: var(--cream-soft);
+  }
+
+  .carousel-caption h4 {
+    color: var(--cream-soft);
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+  }
+
+  .carousel-caption p {
+    font-size: 0.85rem;
+    opacity: 0.85;
+    font-family: 'Inter', sans-serif;
+  }
+
+  .carousel-dots {
+    position: absolute;
+    bottom: 1.25rem;
+    right: 1.5rem;
+    display: flex;
+    gap: 0.5rem;
+    z-index: 3;
+  }
+
+  .carousel-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+    padding: 0;
+  }
+
+  .carousel-dot.active {
+    background: var(--cream-soft);
+    width: 24px;
+    border-radius: 4px;
+  }
+
+  /* Floating badge */
+  .hero-badge {
+    position: absolute;
+    bottom: -20px;
+    left: -30px;
+    background: var(--cream-soft);
+    padding: 1.25rem 1.5rem;
+    border-radius: 4px;
+    box-shadow: var(--shadow);
+    z-index: 4;
+    max-width: 240px;
+    border-left: 3px solid var(--sage);
+  }
+
+  .hero-badge-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--sage-deep);
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+  }
+
+  .hero-badge-text {
+    font-family: 'Fraunces', serif;
+    font-size: 0.95rem;
+    color: var(--ink);
+    line-height: 1.4;
+  }
+
+  /* ============ SECTIONS ============ */
+  section {
+    padding: 7rem 3rem;
+    position: relative;
+    z-index: 2;
+  }
+
+  .section-header {
+    max-width: 720px;
+    margin: 0 auto 4.5rem;
+    text-align: center;
+  }
+
+  .section-eyebrow {
+    display: inline-block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--rose-deep);
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+  }
+
+  .section-header h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
+    margin-bottom: 1.25rem;
+    font-weight: 300;
+  }
+
+  .section-header h2 em {
+    font-style: italic;
+    color: var(--rose-deep);
+  }
+
+  .section-header p {
+    color: var(--ink-soft);
+    font-size: 1.05rem;
+    max-width: 560px;
+    margin: 0 auto;
+  }
+
+  /* ============ ABOUT ============ */
+  .about {
+    background: var(--cream-deep);
+    position: relative;
+  }
+
+  .about-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 5rem;
+    align-items: center;
+  }
+
+  .about-image {
+    aspect-ratio: 3/4;
+    background: var(--rose);
+    border-radius: 2px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .about-image::before {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: -20px;
+    bottom: -20px;
+    border: 1px solid var(--sage);
+    z-index: -1;
+  }
+
+  .about-content h2 {
+    font-size: clamp(1.85rem, 3.5vw, 2.65rem);
+    margin-bottom: 1.75rem;
+    font-weight: 300;
+    line-height: 1.15;
+  }
+
+  .about-content h2 em {
+    font-style: italic;
+    color: var(--rose-deep);
+  }
+
+  .about-content p {
+    color: var(--ink-soft);
+    margin-bottom: 1.25rem;
+    font-size: 1rem;
+  }
+
+  .about-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .stat-number {
+    font-family: 'Fraunces', serif;
+    font-size: 2.25rem;
+    color: var(--bordeaux);
+    font-weight: 400;
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+
+  .stat-label {
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  /* ============ ARCHIVE ============ */
+  .archive {
+    background: var(--cream-deep);
+  }
+
+  .archive-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 2rem 1.5rem;
+  }
+
+  .archive-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+    background: var(--cream-soft);
+    border: 1px solid var(--line);
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.5s;
+  }
+
+  /* Editorial asymmetric layout */
+  .archive-item:nth-child(1) { grid-column: span 7; aspect-ratio: 4 / 3; }
+  .archive-item:nth-child(2) { grid-column: span 5; aspect-ratio: 4 / 3; margin-top: 2.5rem; }
+  .archive-item:nth-child(3) { grid-column: span 5; aspect-ratio: 4 / 3; }
+  .archive-item:nth-child(4) { grid-column: span 7; aspect-ratio: 4 / 3; margin-top: 2.5rem; }
+
+  .archive-item:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+  }
+
+  .archive-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+    filter: saturate(0.92);
+  }
+
+  .archive-item:hover img {
+    transform: scale(1.04);
+    filter: saturate(1);
+  }
+
+  .archive-tag {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    z-index: 2;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 0.78rem;
+    color: var(--bordeaux);
+    background: rgba(251, 246, 238, 0.92);
+    backdrop-filter: blur(8px);
+    padding: 0.4rem 0.85rem;
+    border-radius: 999px;
+    letter-spacing: 0.02em;
+    border: 1px solid var(--line);
+  }
+
+  .archive-cap {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 2;
+    padding: 1.5rem 1.25rem 1.1rem;
+    background: linear-gradient(to top, rgba(42, 38, 34, 0.78), rgba(42, 38, 34, 0));
+    color: var(--cream-soft);
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    pointer-events: none;
+  }
+
+  .archive-cap-title {
+    font-family: 'Fraunces', serif;
+    font-size: 1.05rem;
+    line-height: 1.3;
+    color: var(--cream-soft);
+    font-weight: 400;
+  }
+
+  .archive-cap-meta {
+    font-size: 0.78rem;
+    color: var(--rose);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+
+  /* ============ SERVICES (line list) ============ */
+  #services {
+    background: var(--cream);
+  }
+
+  .service-lines {
+    max-width: 1000px;
+    margin: 0 auto;
+    border-top: 1px solid var(--line);
+  }
+
+  .service-line {
+    display: grid;
+    grid-template-columns: 110px 1fr 40px;
+    align-items: center;
+    gap: 2rem;
+    padding: 2.25rem 1rem;
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    transition: padding 0.4s cubic-bezier(0.4, 0, 0.2, 1), background 0.4s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .service-line::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(180deg, var(--rose-deep), var(--sage));
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .service-line:hover {
+    background: var(--cream-soft);
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .service-line:hover::before {
+    transform: scaleY(1);
+  }
+
+  .service-line-num {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: var(--rose-deep);
+    letter-spacing: 0.04em;
+  }
+
+  .service-line-body {
+    min-width: 0;
+  }
+
+  .service-line-name {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.4rem, 2.6vw, 1.85rem);
+    line-height: 1.2;
+    color: var(--bordeaux);
+    font-weight: 400;
+    margin-bottom: 0.45rem;
+    letter-spacing: -0.01em;
+  }
+
+  .service-line-name em {
+    font-style: italic;
+    color: var(--rose-deep);
+  }
+
+  .service-line-detail {
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+  }
+
+  .service-line-plus {
+    font-family: 'Fraunces', serif;
+    font-size: 1.85rem;
+    color: var(--sage-deep);
+    text-align: right;
+    font-weight: 300;
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), color 0.3s;
+  }
+
+  .service-line:hover .service-line-plus {
+    transform: rotate(90deg);
+    color: var(--bordeaux);
+  }
+
+  /* ============ FIELD NOTES (testimonials) ============ */
+  .notes {
+    background: linear-gradient(135deg, var(--bordeaux) 0%, var(--bordeaux-soft) 100%);
+    color: var(--cream-soft);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .notes::before {
+    content: '"';
+    position: absolute;
+    top: -2rem;
+    left: 5%;
+    font-family: 'Fraunces', serif;
+    font-size: 22rem;
+    color: rgba(232, 197, 192, 0.08);
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .notes .section-header h2,
+  .notes .section-eyebrow {
+    color: var(--cream-soft);
+  }
+
+  .notes .section-header h2 em {
+    color: var(--rose);
+  }
+
+  .notes .section-eyebrow {
+    color: var(--rose);
+  }
+
+  .notes-stack {
+    max-width: 760px;
+    margin: 0 auto;
+    position: relative;
+    min-height: 360px;
+  }
+
+  .note-card {
+    position: absolute;
+    inset: 0;
+    background: rgba(251, 246, 238, 0.06);
+    border: 1px solid rgba(232, 197, 192, 0.25);
+    border-radius: 4px;
+    padding: 2.5rem 2.75rem 2.25rem;
+    backdrop-filter: blur(6px);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.7s, transform 0.7s;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .note-card.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .note-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding-bottom: 1.1rem;
+    border-bottom: 1px solid rgba(232, 197, 192, 0.2);
+  }
+
+  .note-card-num {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--rose);
+    font-weight: 500;
+  }
+
+  .note-card-stamp {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 0.85rem;
+    color: var(--rose);
+    border: 1px solid rgba(232, 197, 192, 0.4);
+    padding: 0.25rem 0.85rem;
+    border-radius: 999px;
+    letter-spacing: 0.04em;
+  }
+
+  .note-card-text {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.15rem, 2.1vw, 1.45rem);
+    font-style: italic;
+    line-height: 1.5;
+    color: var(--cream-soft);
+    font-weight: 300;
+    flex: 1;
+  }
+
+  .note-card-sig {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding-top: 1.1rem;
+    border-top: 1px solid rgba(232, 197, 192, 0.2);
+  }
+
+  .note-card-author {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .note-card-author strong {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    color: var(--cream-soft);
+    font-size: 1rem;
+    letter-spacing: 0.01em;
+  }
+
+  .note-card-author span {
+    font-size: 0.82rem;
+    color: var(--rose);
+  }
+
+  .note-card-date {
+    font-size: 0.78rem;
+    color: var(--rose);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    font-weight: 500;
+  }
+
+  .notes-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 2.75rem;
+  }
+
+  .notes-btn {
+    background: transparent;
+    border: 1px solid rgba(232, 197, 192, 0.4);
+    color: var(--cream-soft);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    padding: 0.65rem 1.4rem;
+    border-radius: 999px;
+    cursor: pointer;
+    letter-spacing: 0.02em;
+    transition: all 0.3s;
+  }
+
+  .notes-btn:hover {
+    background: var(--rose);
+    color: var(--bordeaux);
+    border-color: var(--rose);
+  }
+
+  .notes-counter {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: var(--rose);
+    letter-spacing: 0.04em;
+  }
+
+  /* ============ COLLABORATIONS (numbered list) ============ */
+  .collaborations {
+    background: var(--cream);
+  }
+
+  .collab-list {
+    max-width: 900px;
+    margin: 0 auto;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .collab-row {
+    display: grid;
+    grid-template-columns: 80px 1fr auto;
+    align-items: center;
+    gap: 2rem;
+    padding: 1.5rem 1rem;
+    border-bottom: 1px solid var(--line);
+    transition: padding 0.3s, background 0.3s;
+  }
+
+  .collab-row:last-child { border-bottom: none; }
+
+  .collab-row:hover {
+    background: var(--cream-soft);
+    padding-left: 1.75rem;
+  }
+
+  .collab-row-num {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 0.9rem;
+    color: var(--rose-deep);
+    letter-spacing: 0.03em;
+  }
+
+  .collab-row-name {
+    font-family: 'Fraunces', serif;
+    font-size: 1.2rem;
+    color: var(--bordeaux);
+    font-weight: 400;
+    line-height: 1.3;
+  }
+
+  .collab-row-tag {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--sage-deep);
+    background: var(--cream-deep);
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    font-weight: 600;
+  }
+
+  /* ============ MEDIA (numbered list) ============ */
+  .media {
+    background: var(--cream-deep);
+  }
+
+  .media-list {
+    max-width: 980px;
+    margin: 0 auto;
+    border-top: 1px solid var(--line);
+  }
+
+  .media-entry {
+    display: grid;
+    grid-template-columns: 60px 160px 1fr 80px 30px;
+    gap: 2rem;
+    align-items: center;
+    padding: 1.85rem 1rem;
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+    color: inherit;
+    transition: padding 0.4s cubic-bezier(0.4, 0, 0.2, 1), background 0.4s;
+    position: relative;
+  }
+
+  .media-entry:hover {
+    background: var(--cream-soft);
+    padding-left: 1.75rem;
+    padding-right: 1.75rem;
+  }
+
+  .media-num {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--rose-deep);
+  }
+
+  .media-source {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    color: var(--rose-deep);
+    font-size: 0.92rem;
+    text-transform: lowercase;
+    letter-spacing: 0.02em;
+  }
+
+  .media-headline {
+    font-family: 'Fraunces', serif;
+    font-size: 1.12rem;
+    color: var(--ink);
+    line-height: 1.35;
+    font-weight: 400;
+  }
+
+  .media-date {
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    font-weight: 500;
+  }
+
+  .media-link-arrow {
+    color: var(--bordeaux);
+    font-size: 1.4rem;
+    text-align: right;
+    transition: transform 0.3s;
+  }
+
+  .media-entry:hover .media-link-arrow {
+    transform: translate(4px, -4px);
+  }
+
+  /* ============ CONTACT ============ */
+  .contact {
+    background: var(--cream);
+    padding: 9rem 3rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .contact-bg-text {
+    position: absolute;
+    bottom: -3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: clamp(7rem, 18vw, 16rem);
+    color: rgba(212, 154, 147, 0.10);
+    line-height: 0.85;
+    pointer-events: none;
+    white-space: nowrap;
+    font-weight: 300;
+    z-index: 0;
+  }
+
+  .contact-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .contact .section-eyebrow {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+  }
+
+  .contact h2 {
+    font-size: clamp(2.5rem, 5.5vw, 4rem);
+    line-height: 1.05;
+    font-weight: 300;
+    margin-bottom: 1.75rem;
+    letter-spacing: -0.02em;
+  }
+
+  .contact h2 em {
+    font-style: italic;
+    color: var(--rose-deep);
+  }
+
+  .contact-prompt {
+    color: var(--ink-soft);
+    font-size: 1.1rem;
+    line-height: 1.7;
+    max-width: 580px;
+    margin: 0 auto 3.5rem;
+  }
+
+  .contact-table {
+    border-top: 1px solid var(--line);
+    text-align: left;
+  }
+
+  .contact-row {
+    display: grid;
+    grid-template-columns: 130px 1fr 30px;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.4rem 0.5rem;
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+    color: inherit;
+    transition: padding 0.3s, background 0.3s;
+  }
+
+  .contact-row:hover {
+    background: var(--cream-soft);
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .contact-row-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--sage-deep);
+    font-weight: 600;
+  }
+
+  .contact-row-val {
+    font-family: 'Fraunces', serif;
+    font-size: 1.1rem;
+    color: var(--bordeaux);
+    transition: color 0.3s;
+  }
+
+  .contact-row:hover .contact-row-val {
+    color: var(--rose-deep);
+  }
+
+  .contact-row-arrow {
+    color: var(--bordeaux);
+    font-size: 1.15rem;
+    text-align: right;
+    transition: transform 0.3s;
+  }
+
+  .contact-row:hover .contact-row-arrow {
+    transform: translate(4px, -4px);
+  }
+
+  /* ============ FOOTER ============ */
+  footer {
+    padding: 2.5rem 3rem;
+    text-align: center;
+    background: var(--cream-deep);
+    color: var(--ink-soft);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--line);
+    position: relative;
+    z-index: 2;
+  }
+
+  footer .footer-brand {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    color: var(--bordeaux);
+    margin-bottom: 0.4rem;
+  }
+
+  /* ============ ANIMATIONS ============ */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 900px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links {
+      position: fixed;
+      top: 70px;
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      background: var(--cream-soft);
+      padding: 2rem;
+      gap: 1.5rem;
+      border-bottom: 1px solid var(--line);
+      transform: translateY(-110%);
+      transition: transform 0.4s;
+    }
+    .nav-links.open { transform: translateY(0); }
+    .menu-toggle { display: block; }
+
+    .hero {
+      grid-template-columns: 1fr;
+      padding: 7rem 1.5rem 4rem;
+      gap: 3rem;
+    }
+
+    .hero-decoration { width: 100%; }
+
+    .hero-badge {
+      left: 10px;
+      bottom: -10px;
+    }
+
+    section { padding: 5rem 1.5rem; }
+
+    .about-grid {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    /* Archive: collapse to single column */
+    .archive-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .archive-item:nth-child(n) {
+      grid-column: 1 / -1;
+      margin-top: 0;
+      aspect-ratio: 4 / 3;
+    }
+
+    /* Service lines: tighter on mobile */
+    .service-line {
+      grid-template-columns: 70px 1fr 30px;
+      gap: 1.25rem;
+      padding: 1.75rem 0.75rem;
+    }
+    .service-line:hover {
+      padding-left: 1.25rem;
+      padding-right: 1.25rem;
+    }
+    .service-line-name { font-size: 1.35rem; }
+    .service-line-detail {
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+    }
+
+    /* Field notes: more breathing room */
+    .notes-stack { min-height: 460px; }
+    .note-card {
+      padding: 2rem 1.5rem 1.75rem;
+    }
+
+    /* Collab rows */
+    .collab-row {
+      grid-template-columns: 50px 1fr auto;
+      gap: 1rem;
+      padding: 1.2rem 0.5rem;
+    }
+    .collab-row-name { font-size: 1.05rem; }
+
+    /* Media entries: hide num + arrow, single column-ish */
+    .media-entry {
+      grid-template-columns: 1fr;
+      gap: 0.4rem;
+      padding: 1.4rem 0;
+    }
+    .media-num, .media-link-arrow { display: none; }
+    .media-headline { font-size: 1.05rem; }
+
+    /* Contact rows */
+    .contact { padding: 6rem 1.5rem; }
+    .contact-row {
+      grid-template-columns: 90px 1fr 24px;
+      gap: 1rem;
+      padding: 1.1rem 0.25rem;
+    }
+    .contact-row-val { font-size: 1rem; }
+  }
+</style>
 </head>
 <body>
 
-    <header>
-        <div class="container">
-            <h1>Vanesa Štítnická</h1>
-            <p>Student of International Relations | Climate Activist | Project Coordinator</p>
-            
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/vanesa-stitnicka-DOPLNIT" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="mailto:tvoj-email@adresa.sk" title="Email"><i class="fas fa-envelope"></i></a>
-            </div>
-            
-            <a href="#contact" class="btn">Kontaktujte ma</a>
+<!-- ============ NAVIGATION ============ -->
+<nav id="nav">
+  <div class="nav-logo">Vanesa <span>Štítnická</span></div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">O mne</a></li>
+    <li><a href="#archive">Archív</a></li>
+    <li><a href="#services">Služby</a></li>
+    <li><a href="#collaborations">Spolupráce</a></li>
+    <li><a href="#media">V médiách</a></li>
+    <li><a href="#contact" class="nav-cta">Napíšte mi</a></li>
+  </ul>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="hero-decoration"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">Klimatická spravodlivosť · Komunity · Vzdelávanie</div>
+    <h1>Pomáham ľuďom <em>porozumieť</em> klíme a meniť ju spolu.</h1>
+    <p class="hero-subtitle">
+      Som lektorka, facilitátorka a projektová manažérka. Pre organizácie, školy, samosprávy a iniciatívy navrhujem workshopy, podujatia a programy, ktoré prepájajú zelenú transformáciu so sociálnou spravodlivosťou a aktívnym zapájaním ľudí.
+    </p>
+    <div class="hero-cta-group">
+      <a href="#contact" class="btn-primary">Dohodnúť spoluprácu →</a>
+      <a href="#services" class="btn-secondary">Pozrieť služby</a>
+    </div>
+  </div>
+
+  <div style="position: relative;">
+    <div class="hero-carousel" id="heroCarousel">
+      <div class="carousel-slide active">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=900&auto=format&fit=crop" alt="Workshop">
+        <div class="carousel-caption">
+          <h4>Workshop o klimatickej spravodlivosti</h4>
+          <p>Bratislava, 2024</p>
         </div>
-    </header>
-
-    <div class="container">
-
-        <section id="about">
-            <h2 class="section-title">O mne</h2>
-            <div class="card" style="border-left: none; text-align: center; max-width: 800px; margin: 0 auto;">
-                <p>
-                    Som študentkou <strong>Medzinárodných vzťahov na UMB</strong> v Banskej Bystrici so silným zameraním na environmentalistiku, občiansky aktivizmus a komunitný manažment. Verím, že veľké zmeny začínajú v regiónoch. 
-                    Aktuálne pôsobím ako koordinátorka pre iniciatívu <em>Klíma ťa potrebuje</em>, kde spájam mladých ľudí a tvorím priestor pre dialóg o udržateľnej budúcnosti.
-                </p>
-            </div>
-        </section>
-
-        <section id="experience">
-            <h2 class="section-title">Projekty & Skúsenosti</h2>
-            <div class="grid">
-                
-                <div class="card">
-                    <span class="card-date">2022 – Súčasnosť</span>
-                    <h3>Klíma ťa potrebuje</h3>
-                    <p><strong>Koordinátorka klimatického hubu (Banská Bystrica)</strong></p>
-                    <p>Založenie a vedenie regionálneho hubu, organizácia diskusií "KlimaTalk", mobilizácia dobrovoľníkov a komunikácia s verejnosťou.</p>
-                    <span class="tag">Leadership</span>
-                    <span class="tag">Event Management</span>
-                </div>
-
-                <div class="card">
-                    <span class="card-date">2024 – Súčasnosť</span>
-                    <h3>Zelená UMB</h3>
-                    <p><strong>Ambasádorka</strong></p>
-                    <p>Reprezentácia Univerzity Mateja Bela v ekologických témach, organizácia osvetových aktivít na akademickej pôde.</p>
-                    <span class="tag">Univerzita</span>
-                    <span class="tag">Ekológia</span>
-                </div>
-
-                <div class="card">
-                    <span class="card-date">2023 – 2024</span>
-                    <h3>EKO V MÓDE & SWAPy</h3>
-                    <p><strong>Organizátorka & Moderátorka</strong></p>
-                    <p>Moderovanie diskusií o cirkulárnej ekonomike a Slow Fashion v OC Europa. Organizácia workshopov o upcyklácii.</p>
-                    <span class="tag">Public Speaking</span>
-                    <span class="tag">Fashion</span>
-                </div>
-
-            </div>
-        </section>
-
-        <section id="awards">
-            <h2 class="section-title">Ocenenia</h2>
-            <div class="card" style="background: linear-gradient(to right, #fff, #f4fcf4);">
-                <h3>🥉 Žena roka 2025</h3>
-                <p><strong>3. miesto v kategórii Zodpovednosť za udržateľnú budúcnosť</strong> (Banskobystrický kraj).</p>
-                <p>Ocenenie za aktívny prínos v oblasti ochrany životného prostredia a komunitného organizovania.</p>
-            </div>
-        </section>
-
-        <section id="media">
-            <h2 class="section-title">Médiá & Publikácie</h2>
-            <div class="grid">
-                
-                <div class="card">
-                    <h3>Equal Pay Day</h3>
-                    <p>Rozhovor o aktivizme a potrebách klímy.</p>
-                    <a href="https://www.equalpayday.sk/2024/05/30/aktivistka-vanesa-stitnicka-vie-ako-velmi-nas-klima-potrebuje/" target="_blank" class="media-link">Prečítať článok <i class="fas fa-external-link-alt"></i></a>
-                </div>
-
-                <div class="card">
-                    <h3>Akčné Ženy</h3>
-                    <p>Spomienka v článku o globálnom a lokálnom aktivizme.</p>
-                    <a href="https://akcnezeny.sk/greta-thunberg-dievca-ktore-rozhybalo-svet/" target="_blank" class="media-link">Prečítať článok <i class="fas fa-external-link-alt"></i></a>
-                </div>
-
-                <div class="card">
-                    <h3>Bystricoviny</h3>
-                    <p>O podujatí EKO V MÓDE a udržateľnom prístupe v Banskej Bystrici.</p>
-                    <a href="https://www.bystricoviny.sk/titulka/podujatie-eko-v-mode-bystricka-europa-opat-otvara-temu-zodpovedneho-a-udrzatelneho-pristupu/" target="_blank" class="media-link">Prečítať článok <i class="fas fa-external-link-alt"></i></a>
-                </div>
-
-            </div>
-        </section>
-
+      </div>
+      <div class="carousel-slide">
+        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=900&auto=format&fit=crop" alt="Komunitné stretnutie">
+        <div class="carousel-caption">
+          <h4>Facilitácia komunitnej diskusie</h4>
+          <p>Banská Bystrica, 2024</p>
+        </div>
+      </div>
+      <div class="carousel-slide">
+        <img src="https://images.unsplash.com/photo-1559223607-a43c990c692c?w=900&auto=format&fit=crop" alt="Konferencia">
+        <div class="carousel-caption">
+          <h4>European Climate Pact stretnutie</h4>
+          <p>Brusel, 2023</p>
+        </div>
+      </div>
+      <div class="carousel-slide">
+        <img src="https://images.unsplash.com/photo-1591115765373-5207764f72e7?w=900&auto=format&fit=crop" alt="Školenie">
+        <div class="carousel-caption">
+          <h4>Vzdelávanie pre školy</h4>
+          <p>Stredné Slovensko, 2024</p>
+        </div>
+      </div>
+      <div class="carousel-dots" id="carouselDots"></div>
     </div>
 
-    <footer id="contact">
-        <p>Vanesa Štítnická &copy; 2026</p>
-        <p>
-            <a href="https://www.linkedin.com/in/vanesa-stitnicka-DOPLNIT" style="color: #2c5f2d; font-weight: bold;">LinkedIn</a> | 
-            <a href="mailto:email@adresa.sk" style="color: #2c5f2d; font-weight: bold;">Email</a>
-        </p>
-    </footer>
+    <div class="hero-badge">
+      <div class="hero-badge-label">European Climate Pact</div>
+      <div class="hero-badge-text">Ambasádorka pre Slovensko</div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="about-image reveal">
+      <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=700&auto=format&fit=crop" alt="Vanesa Štítnická">
+    </div>
+    <div class="about-content reveal">
+      <span class="section-eyebrow">O mne</span>
+      <h2>Klíma nie je iba dáta — je to <em>otázka spravodlivosti</em>.</h2>
+      <p>
+        Posledných niekoľko rokov sa venujem prepájaniu klimatickej krízy s tým, čo sa deje s ľuďmi a komunitami. Pracujem ako lektorka, facilitátorka a projektová manažérka — s mimovládnymi organizáciami, samosprávami, školami aj firmami.
+      </p>
+      <p>
+        Verím, že zelená transformácia má zmysel iba vtedy, keď je zrozumiteľná, sociálne citlivá a postavená na hlasoch ľudí, ktorých sa najviac týka. To je línia, ktorá ma vedie pri každom workshope, paneli a projekte.
+      </p>
+
+      <div class="about-stats">
+        <div>
+          <div class="stat-number">7+</div>
+          <div class="stat-label">rokov v téme</div>
+        </div>
+        <div>
+          <div class="stat-number">50+</div>
+          <div class="stat-label">workshopov a podujatí</div>
+        </div>
+        <div>
+          <div class="stat-number">15+</div>
+          <div class="stat-label">spolupracujúcich organizácií</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ARCHIVE (photos) ============ -->
+<section class="archive" id="archive">
+  <div class="section-header reveal">
+    <span class="section-eyebrow">Archív praxe</span>
+    <h2>Workshopy, stretnutia, <em>polia pôsobenia</em></h2>
+    <p>Výber zo živej praxe — momenty zo workshopov, facilitácií a podujatí, ktoré som viedla či spoluvytvárala.</p>
+  </div>
+
+  <div class="archive-grid">
+    <figure class="archive-item reveal">
+      <span class="archive-tag">— 01 · Workshop</span>
+      <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=900&amp;auto=format&amp;fit=crop" alt="Workshop o klimatickej spravodlivosti">
+      <figcaption class="archive-cap">
+        <span class="archive-cap-title">Klimatická spravodlivosť — workshop pre stredné školy</span>
+        <span class="archive-cap-meta">Bratislava · 03 / 2024</span>
+      </figcaption>
+    </figure>
+
+    <figure class="archive-item reveal">
+      <span class="archive-tag">— 02 · Facilitácia</span>
+      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=900&amp;auto=format&amp;fit=crop" alt="Komunitná diskusia">
+      <figcaption class="archive-cap">
+        <span class="archive-cap-title">Komunitná diskusia o energetike</span>
+        <span class="archive-cap-meta">Banská Bystrica · 06 / 2024</span>
+      </figcaption>
+    </figure>
+
+    <figure class="archive-item reveal">
+      <span class="archive-tag">— 03 · Konferencia</span>
+      <img src="https://images.unsplash.com/photo-1559223607-a43c990c692c?w=900&amp;auto=format&amp;fit=crop" alt="Európska konferencia">
+      <figcaption class="archive-cap">
+        <span class="archive-cap-title">European Climate Pact — výročné stretnutie</span>
+        <span class="archive-cap-meta">Brusel · 11 / 2023</span>
+      </figcaption>
+    </figure>
+
+    <figure class="archive-item reveal">
+      <span class="archive-tag">— 04 · Vzdelávanie</span>
+      <img src="https://images.unsplash.com/photo-1591115765373-5207764f72e7?w=900&amp;auto=format&amp;fit=crop" alt="Cyklus pre učiteľov">
+      <figcaption class="archive-cap">
+        <span class="archive-cap-title">Cyklus pre učiteľov stredných škôl</span>
+        <span class="archive-cap-meta">Stredné Slovensko · 2024</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ SERVICES (line list) ============ -->
+<section id="services">
+  <div class="section-header reveal">
+    <span class="section-eyebrow">Čo robím</span>
+    <h2>Štyri spôsoby, ako vám viem <em>pomôcť</em></h2>
+    <p>Každú spoluprácu staviam na konkrétnom kontexte vašej organizácie alebo komunity. Toto sú oblasti, v ktorých mám najviac skúseností.</p>
+  </div>
+
+  <div class="service-lines">
+    <div class="service-line reveal">
+      <div class="service-line-num">01 / 04</div>
+      <div class="service-line-body">
+        <div class="service-line-name">Lektoring &amp; <em>workshopy</em></div>
+        <div class="service-line-detail">Školy · Organizácie · Firmy</div>
+      </div>
+      <div class="service-line-plus">+</div>
+    </div>
+
+    <div class="service-line reveal">
+      <div class="service-line-num">02 / 04</div>
+      <div class="service-line-body">
+        <div class="service-line-name">Facilitácia &amp; <em>moderovanie</em></div>
+        <div class="service-line-detail">Komunity · Panely · Diskusie</div>
+      </div>
+      <div class="service-line-plus">+</div>
+    </div>
+
+    <div class="service-line reveal">
+      <div class="service-line-num">03 / 04</div>
+      <div class="service-line-body">
+        <div class="service-line-name">Projektový &amp; eventový <em>manažment</em></div>
+        <div class="service-line-detail">Projekty · Podujatia · Kampane</div>
+      </div>
+      <div class="service-line-plus">+</div>
+    </div>
+
+    <div class="service-line reveal">
+      <div class="service-line-num">04 / 04</div>
+      <div class="service-line-body">
+        <div class="service-line-name">Konzultácie pre <em>udržateľnosť</em></div>
+        <div class="service-line-detail">Stratégia · Komunikácia · Samosprávy</div>
+      </div>
+      <div class="service-line-plus">+</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FIELD NOTES (testimonials as journal cards) ============ -->
+<section class="notes" id="notes">
+  <div class="section-header reveal">
+    <span class="section-eyebrow">Terénne poznámky</span>
+    <h2>Čo o spolupráci hovoria <em>ľudia</em></h2>
+  </div>
+
+  <div class="notes-stack reveal" id="notesStack">
+    <div class="note-card active">
+      <div class="note-card-header">
+        <span class="note-card-num">Záznam — 01 / Komunitná iniciatíva</span>
+        <span class="note-card-stamp">overené</span>
+      </div>
+      <p class="note-card-text">Vanesa dokázala citlivo previesť celú našu komunitu náročnou diskusiou o energetike. Nakoniec sme sa rozišli s konkrétnym plánom, nie s ďalšou hádkou.</p>
+      <div class="note-card-sig">
+        <div class="note-card-author">
+          <strong>Mária K.</strong>
+          <span>Koordinátorka, lokálna iniciatíva</span>
+        </div>
+        <div class="note-card-date">06 / 2024</div>
+      </div>
+    </div>
+
+    <div class="note-card">
+      <div class="note-card-header">
+        <span class="note-card-num">Záznam — 02 / Stredná škola</span>
+        <span class="note-card-stamp">overené</span>
+      </div>
+      <p class="note-card-text">Workshop o klimatickej spravodlivosti pre našu školu bol najlepšie pripravený program, aký sme mali. Žiaci o ňom hovoria dodnes.</p>
+      <div class="note-card-sig">
+        <div class="note-card-author">
+          <strong>Peter D.</strong>
+          <span>Učiteľ, stredná škola</span>
+        </div>
+        <div class="note-card-date">04 / 2024</div>
+      </div>
+    </div>
+
+    <div class="note-card">
+      <div class="note-card-header">
+        <span class="note-card-num">Záznam — 03 / Mimovládna organizácia</span>
+        <span class="note-card-stamp">overené</span>
+      </div>
+      <p class="note-card-text">Profesionálka, ktorá má jasnú víziu a zároveň vie počúvať. S Vanesou sme zrealizovali podujatie, ktoré dalo zmysel našej cieľovke aj donorom.</p>
+      <div class="note-card-sig">
+        <div class="note-card-author">
+          <strong>Lucia M.</strong>
+          <span>Programová manažérka, MVO</span>
+        </div>
+        <div class="note-card-date">09 / 2024</div>
+      </div>
+    </div>
+
+    <div class="note-card">
+      <div class="note-card-header">
+        <span class="note-card-num">Záznam — 04 / Nezisková organizácia</span>
+        <span class="note-card-stamp">overené</span>
+      </div>
+      <p class="note-card-text">Vanesa prináša do každej spolupráce kombináciu odbornosti a ľudskosti. To je v klimatickom sektore vzácne.</p>
+      <div class="note-card-sig">
+        <div class="note-card-author">
+          <strong>Tomáš H.</strong>
+          <span>Riaditeľ neziskovej organizácie</span>
+        </div>
+        <div class="note-card-date">11 / 2024</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="notes-controls">
+    <button class="notes-btn" id="notesPrev" aria-label="Predošlý záznam">← predošlý</button>
+    <span class="notes-counter" id="notesCounter">01 / 04</span>
+    <button class="notes-btn" id="notesNext" aria-label="Ďalší záznam">ďalší →</button>
+  </div>
+</section>
+
+<!-- ============ COLLABORATIONS (numbered list) ============ -->
+<section class="collaborations" id="collaborations">
+  <div class="section-header reveal">
+    <span class="section-eyebrow">Spolupráce</span>
+    <h2>Organizácie, s ktorými som <em>pracovala</em></h2>
+    <p>Od mimovládok cez nadácie až po inštitúcie — výber z partnerov, s ktorými som realizovala projekty, workshopy a podujatia.</p>
+  </div>
+
+  <div class="collab-list reveal">
+    <div class="collab-row">
+      <span class="collab-row-num">— 01</span>
+      <span class="collab-row-name">Klíma ťa potrebuje</span>
+      <span class="collab-row-tag">MVO</span>
+    </div>
+    <div class="collab-row">
+      <span class="collab-row-num">— 02</span>
+      <span class="collab-row-name">European Climate Pact</span>
+      <span class="collab-row-tag">EÚ</span>
+    </div>
+    <div class="collab-row">
+      <span class="collab-row-num">— 03</span>
+      <span class="collab-row-name">OZ Vydra</span>
+      <span class="collab-row-tag">MVO</span>
+    </div>
+    <div class="collab-row">
+      <span class="collab-row-num">— 04</span>
+      <span class="collab-row-name">PDCS</span>
+      <span class="collab-row-tag">MVO</span>
+    </div>
+    <div class="collab-row">
+      <span class="collab-row-num">— 05</span>
+      <span class="collab-row-name">Nadácia Pontis</span>
+      <span class="collab-row-tag">Nadácia</span>
+    </div>
+    <div class="collab-row">
+      <span class="collab-row-num">— 06</span>
+      <span class="collab-row-name">Kancelária prezidenta SR</span>
+      <span class="collab-row-tag">Inštitúcia</span>
+    </div>
+    <div class="collab-row">
+      <span class="collab-row-num">— 07</span>
+      <span class="collab-row-name">Greenpeace Slovensko</span>
+      <span class="collab-row-tag">MVO</span>
+    </div>
+    <div class="collab-row">
+      <span class="collab-row-num">— 08</span>
+      <span class="collab-row-name">Erko</span>
+      <span class="collab-row-tag">MVO</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MEDIA (numbered list) ============ -->
+<section class="media" id="media">
+  <div class="section-header reveal">
+    <span class="section-eyebrow">V médiách</span>
+    <h2>Rozhovory, články a <em>verejné vystúpenia</em></h2>
+    <p>Výber z toho, kde som hovorila o klíme, komunitách a zelenej transformácii.</p>
+  </div>
+
+  <div class="media-list">
+    <a href="https://www.bbfm.sk/novinky/vanesa-stitnicka-velvyslankyna-europskeho-klimatickeho-paktu-je-sucastou-organizacie-klima-ta-potrebuje" class="media-entry reveal" target="_blank" rel="noopener">
+      <div class="media-num">01.</div>
+      <div class="media-source">BBFM</div>
+      <div class="media-headline">Vanesa Štítnická — veľvyslankyňa Európskeho klimatického paktu</div>
+      <div class="media-date">2024</div>
+      <div class="media-link-arrow">↗</div>
+    </a>
+    <a href="https://climate-pact.europa.eu/meet-community/climate-pact-ambassadors/vanesa-stitnicka_en" class="media-entry reveal" target="_blank" rel="noopener">
+      <div class="media-num">02.</div>
+      <div class="media-source">European Climate Pact</div>
+      <div class="media-headline">Profil ambasádorky pre Slovensko</div>
+      <div class="media-date">2024</div>
+      <div class="media-link-arrow">↗</div>
+    </a>
+    <a href="#" class="media-entry reveal" target="_blank" rel="noopener">
+      <div class="media-num">03.</div>
+      <div class="media-source">Denník N</div>
+      <div class="media-headline">Rozhovor o tom, prečo klíma nie je iba téma pre vedcov</div>
+      <div class="media-date">2024</div>
+      <div class="media-link-arrow">↗</div>
+    </a>
+    <a href="#" class="media-entry reveal" target="_blank" rel="noopener">
+      <div class="media-num">04.</div>
+      <div class="media-source">Rádio Devín</div>
+      <div class="media-headline">Klimatická spravodlivosť a sociálna citlivosť</div>
+      <div class="media-date">2024</div>
+      <div class="media-link-arrow">↗</div>
+    </a>
+    <a href="#" class="media-entry reveal" target="_blank" rel="noopener">
+      <div class="media-num">05.</div>
+      <div class="media-source">Refresher</div>
+      <div class="media-headline">Mladí, ktorí menia Slovensko zelenšie</div>
+      <div class="media-date">2023</div>
+      <div class="media-link-arrow">↗</div>
+    </a>
+    <a href="#" class="media-entry reveal" target="_blank" rel="noopener">
+      <div class="media-num">06.</div>
+      <div class="media-source">SME</div>
+      <div class="media-headline">Komentár: Prečo potrebujeme klimatický dialóg s komunitami</div>
+      <div class="media-date">2023</div>
+      <div class="media-link-arrow">↗</div>
+    </a>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="contact-bg-text" aria-hidden="true">spolupracujme</div>
+
+  <div class="contact-inner">
+    <span class="section-eyebrow reveal">Spojme sa</span>
+    <h2 class="reveal">Pripravme niečo, na čo budete <em>pyšní</em></h2>
+    <p class="contact-prompt reveal">
+      Hľadáte lektorku, facilitátorku alebo projektovú podporu pre vaše podujatie či program? Napíšte mi pár viet o vašom projekte, ozvem sa zvyčajne do dvoch pracovných dní.
+    </p>
+
+    <div class="contact-table reveal">
+      <a href="mailto:vanesa.stitnicka@gmail.com" class="contact-row">
+        <span class="contact-row-label">E-mail</span>
+        <span class="contact-row-val">vanesa.stitnicka@gmail.com</span>
+        <span class="contact-row-arrow">↗</span>
+      </a>
+      <a href="tel:+421902516257" class="contact-row">
+        <span class="contact-row-label">Telefón</span>
+        <span class="contact-row-val">+421 902 516 257</span>
+        <span class="contact-row-arrow">↗</span>
+      </a>
+      <a href="https://www.linkedin.com/in/vanesa-%C5%A1t%C3%ADtnick%C3%A1-657868295/" target="_blank" rel="noopener" class="contact-row">
+        <span class="contact-row-label">LinkedIn</span>
+        <span class="contact-row-val">/vanesa-štítnická</span>
+        <span class="contact-row-arrow">↗</span>
+      </a>
+      <a href="https://www.instagram.com/vanesstitnicka/" class="contact-row">
+        <span class="contact-row-label">Instagram</span>
+        <span class="contact-row-val">@vanesa.stitnicka</span>
+        <span class="contact-row-arrow">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-brand">Vanesa Štítnická</div>
+  <div>© 2025 — Všetky práva vyhradené · Web s láskou ku klíme aj k ľuďom</div>
+</footer>
+
+<script>
+  // === Navigation: scroll behavior + mobile toggle ===
+  const nav = document.getElementById('nav');
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 30);
+  });
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+  });
+
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.addEventListener('click', () => navLinks.classList.remove('open'));
+  });
+
+  // === Hero carousel ===
+  const slides = document.querySelectorAll('#heroCarousel .carousel-slide');
+  const dotsContainer = document.getElementById('carouselDots');
+  let currentSlide = 0;
+
+  slides.forEach((_, i) => {
+    const dot = document.createElement('button');
+    dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+    dot.setAttribute('aria-label', 'Slide ' + (i + 1));
+    dot.addEventListener('click', () => goToSlide(i));
+    dotsContainer.appendChild(dot);
+  });
+
+  const dots = document.querySelectorAll('.carousel-dot');
+
+  function goToSlide(index) {
+    slides[currentSlide].classList.remove('active');
+    dots[currentSlide].classList.remove('active');
+    currentSlide = index;
+    slides[currentSlide].classList.add('active');
+    dots[currentSlide].classList.add('active');
+  }
+
+  let heroInterval = setInterval(() => {
+    goToSlide((currentSlide + 1) % slides.length);
+  }, 5000);
+
+  // Pause on hover
+  const heroCarousel = document.getElementById('heroCarousel');
+  heroCarousel.addEventListener('mouseenter', () => clearInterval(heroInterval));
+  heroCarousel.addEventListener('mouseleave', () => {
+    heroInterval = setInterval(() => {
+      goToSlide((currentSlide + 1) % slides.length);
+    }, 5000);
+  });
+
+  // === Field notes (testimonials) carousel ===
+  const noteCards = document.querySelectorAll('.note-card');
+  const notesPrev = document.getElementById('notesPrev');
+  const notesNext = document.getElementById('notesNext');
+  const notesCounter = document.getElementById('notesCounter');
+  const notesStack = document.getElementById('notesStack');
+  let currentNote = 0;
+
+  function goToNote(i) {
+    noteCards[currentNote].classList.remove('active');
+    currentNote = (i + noteCards.length) % noteCards.length;
+    noteCards[currentNote].classList.add('active');
+    notesCounter.textContent =
+      String(currentNote + 1).padStart(2, '0') + ' / ' +
+      String(noteCards.length).padStart(2, '0');
+  }
+
+  notesPrev.addEventListener('click', () => goToNote(currentNote - 1));
+  notesNext.addEventListener('click', () => goToNote(currentNote + 1));
+
+  let noteTimer = setInterval(() => goToNote(currentNote + 1), 7000);
+  notesStack.addEventListener('mouseenter', () => clearInterval(noteTimer));
+  notesStack.addEventListener('mouseleave', () => {
+    noteTimer = setInterval(() => goToNote(currentNote + 1), 7000);
+  });
+
+  // === Reveal on scroll ===
+  const revealElements = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  revealElements.forEach(el => observer.observe(el));
+</script>
 
 </body>
 </html>
